@@ -1,4 +1,7 @@
 from utils import db_connect
 engine = db_connect()
 
-# your code here
+if __name__ == "__main__":
+    print("Project initialized.")
+    # Add analysis code here
+
